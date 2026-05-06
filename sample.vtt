@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+John Doe: Hello everyone, thank you for joining the meeting today.
+
+00:00:05.100 --> 00:00:10.000
+Jane Smith: Thanks John. I'm ready to discuss the project roadmap.
+
+00:00:10.100 --> 00:00:15.000
+John Doe: Great. First, let's look at the implementation plan for the Teams integration.
+
+00:00:15.100 --> 00:00:20.000
+Jane Smith: I think we should focus on the Graph API authentication first.
+
+00:00:20.100 --> 00:00:25.000
+John Doe: Agreed. I've already set up a prototype backend for that.
